@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://npmeduai.onrender.com/sitemap.xml
